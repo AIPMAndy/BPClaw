@@ -180,3 +180,7 @@ python3 skills/public/bpclaw/scripts/export_doc.py --input <bp.md> --output <bp.
 <p align="center">
   ⭐ If this helps, please give it a star! / 觉得有用请点个 Star！
 </p>
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
